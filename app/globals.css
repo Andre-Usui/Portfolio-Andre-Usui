@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0f172a;
+  --fg: #e6eef8;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-900 text-slate-100 antialiased;
+  background-image: radial-gradient(circle at 10% 10%, rgba(124, 58, 237, 0.08), transparent 8%), radial-gradient(circle at 90% 90%, rgba(59, 130, 246, 0.04), transparent 12%);
+}
+
+.focus-ring:focus {
+  outline: 2px solid rgba(124, 58, 237, 0.6);
+  outline-offset: 2px;
+}
+
+.parallax-layer {
+  will-change: transform;
+}
